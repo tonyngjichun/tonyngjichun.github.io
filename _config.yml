@@ -6,12 +6,12 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Tony
 middle_name:
 last_name: Ng
-email: tn1214@ic.ac.uk
+email: tonyngjichun@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic portfolio site of Tony Ng, computer vision researcher.
+  Senior Research Scientist at Google DeepMind working on generative AI, multimodal systems, data attribution, and computer vision.
 footer_text: >
-  Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  Powered by <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>.
+  Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🆖 # the emoji used as the favicon
@@ -31,10 +31,10 @@ impressum_path:  # set to path to include impressum link in the footer, use the 
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 
 # Dimensions
-max_width: 800px
+max_width: 920px
 
 # TODO: add layout settings (single page vs. multi-page)
 
@@ -42,8 +42,8 @@ max_width: 800px
 # Open Graph
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+og_image: /assets/img/gmfD0li0G0Y2CRPK.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -52,8 +52,8 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 github_username: tonyngjichun # your GitHub user name
 gitlab_username: # your GitLab user name
 twitter_username: tonyngjichun # your Twitter handle
-linkedin_username: tony-n-b88b1512b # your LinkedIn user name
-scholar_userid: user=P4S4IokAAAAJ # your Google Scholar ID
+linkedin_username: tony-ng-b88b1512b # your LinkedIn user name
+scholar_userid: P4S4IokAAAAJ # your Google Scholar ID
 orcid_id: # your ORCID ID
 medium_username: # your Medium username
 quora_username: # your Quora username
@@ -69,7 +69,7 @@ stackoverflow_id: #your stackoverflow id
 rss_icon: false
 
 contact_note: >
-  Feel free to contact me via email, Twitter or LinkedIn DM :)
+  Feel free to reach out via email, X/Twitter, or LinkedIn.
 
 google_analytics: UA-XXXXXXXXX # out your google-analytics code
 panelbear_analytics: XXXXXXXXX # panelbear analytics site ID
@@ -98,10 +98,10 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false
     permalink: /news/:path/
   projects:
-    output: true
+    output: false
     permalink: /projects/:path/
 
 news_limit: 5
@@ -242,8 +242,8 @@ jekyll-diagrams:
 
 enable_google_analytics:    false  # enables google analytics
 enable_panelbear_analytics: false  # enables panelbear analytics
-enable_mansory:             true   # enables automatic project cards arangement
-enable_math:                true   # enables math typesetting (uses MathJax)
+enable_mansory:             false  # enables automatic project cards arangement
+enable_math:                false  # enables math typesetting (uses MathJax)
 enable_tooltips:            false  # enables automatic tooltip links generated
                                    # for each section titles on pages and posts
 enable_darkmode:            true   # enables switching between light/dark modes
@@ -251,7 +251,7 @@ enable_navbar_social:       false  # enables displaying social links in the
                                    # navbar on the about page
 enable_project_categories:  true   # enables categorization of projects into
                                    # multiple categories
-enable_medium_zoom:         true   # enables image zoom feature (as on medium.com)
+enable_medium_zoom:         false  # enables image zoom feature (as on medium.com)
 
 
 # -----------------------------------------------------------------------------

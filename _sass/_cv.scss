@@ -4,64 +4,91 @@
 
 .cv-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
   gap: 2rem;
   align-items: center;
   margin-bottom: 2rem;
   padding: 2rem;
-  background: #fff;
+  background: var(--global-card-bg);
   border-radius: 22px;
   border: 1px solid var(--global-divider-color);
+  box-shadow: 0 12px 30px rgba(11, 27, 43, 0.06);
 }
 
 .cv-hero h2 {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.cv-hero p {
+  color: var(--global-text-color-light);
+}
+
+.cv-contact {
+  p {
+    margin-bottom: 0.45rem;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .cv-contact-label {
+    color: var(--global-text-color);
+    margin-bottom: 0.65rem;
+  }
 }
 
 .cv-actions {
   display: flex;
   gap: 0.75rem;
   flex-wrap: wrap;
+  margin-top: 1.25rem;
 }
 
 .cv-actions a {
   border: 1px solid var(--global-text-color);
-  padding: 0.5rem 1.1rem;
+  padding: 0.55rem 1.15rem;
   border-radius: 999px;
   text-decoration: none;
+  font-size: 0.92rem;
   font-weight: 600;
   color: var(--global-text-color);
+  transition: transform 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+    text-decoration: none;
+  }
+
+  &:not(.primary):hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+  }
 }
 
 .cv-actions a.primary {
-  background: var(--global-theme-color);
-  border-color: var(--global-theme-color);
-  color: #fff;
-}
-
-.cv-embed {
-  width: 100%;
-  height: 860px;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 18px;
+  background: var(--global-accent-fill);
+  border-color: var(--global-accent-fill);
+  color: var(--global-accent-ink);
+  box-shadow: 0 8px 22px rgba(240, 138, 36, 0.28);
 }
 
 .cv-sections {
-  margin-top: 3rem;
+  margin-top: 1.75rem;
   display: grid;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .cv-section {
-  background: #fff;
+  background: var(--global-card-bg);
   border-radius: 20px;
   padding: 1.75rem;
   border: 1px solid var(--global-divider-color);
-  box-shadow: 0 12px 30px rgba(11, 27, 43, 0.08);
+  box-shadow: 0 10px 26px rgba(11, 27, 43, 0.06);
 }
 
 .cv-section h3 {
-  margin-bottom: 1rem;
+  margin-bottom: 1.15rem;
+  font-size: 1.4rem;
 }
 
 .cv-grid {
@@ -72,25 +99,84 @@
 
 .cv-item-title {
   font-weight: 700;
+  font-size: 1.02rem;
 }
 
 .cv-item-meta {
   color: var(--global-text-color-light);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
+  margin-top: 0.15rem;
 }
 
 .cv-item-bullets {
-  margin-top: 0.5rem;
-  padding-left: 1.1rem;
+  margin-top: 0.55rem;
+  padding-left: 1.15rem;
+  li {
+    margin-bottom: 0.35rem;
+    line-height: 1.5;
+    font-size: 0.94rem;
+  }
+}
+
+.cv-pdf-details {
+  margin-top: 2rem;
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 18px;
+  padding: 1.15rem 1.5rem;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--global-theme-color);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "+";
+      font-size: 1.25rem;
+      line-height: 1;
+      color: var(--global-text-color-light);
+    }
+  }
+
+  &[open] summary::after {
+    content: "−";
+  }
+}
+
+.cv-embed {
+  width: 100%;
+  height: 820px;
+  margin-top: 1.25rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 14px;
+  background: #ffffff;
 }
 
 @media (max-width: 768px) {
   .cv-hero {
     grid-template-columns: 1fr;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .cv-section {
+    padding: 1.35rem;
   }
 
   .cv-grid {
     grid-template-columns: 1fr;
+  }
+
+  .cv-embed {
+    height: 540px;
   }
 }
 
@@ -100,26 +186,25 @@
     box-shadow: none;
     border: none;
   }
+
+  .cv-pdf-details {
+    display: none;
+  }
 }
 
 html[data-theme='dark'] {
   .cv-hero,
   .cv-section {
-    background: #101a24;
-    border-color: rgba(244, 239, 231, 0.15);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
   }
 
   .cv-actions a {
-    border-color: #f4efe7;
+    border-color: rgba(244, 239, 231, 0.45);
     color: #f4efe7;
   }
 
   .cv-actions a.primary {
-    color: #09111a;
-  }
-
-  .cv-embed {
-    border-color: rgba(244, 239, 231, 0.2);
+    border-color: var(--global-accent-fill);
+    color: var(--global-accent-ink);
   }
 }

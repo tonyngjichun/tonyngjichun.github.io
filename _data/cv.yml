@@ -16,7 +16,7 @@ experience:
     dates: Aug 2024 - Apr 2026
     bullets:
       - Multimodal (text, image, video, audio) diffusion models to optimize ad performance across Meta platforms.
-      - Current focus on post-training (SFT, DPO, RL and distillation) to improve quality and speed.
+      - Focused on post-training (SFT, DPO, RL, and model distillation achieving ~100x speedup) to improve generation quality and efficiency.
       - Data curation pipelines from pre and mid-training (millions of assets) to post-training (thousands of high-quality samples).
       - Evaluation guidelines for generation quality, deployed at scale with annotators.
       - Boosted advertiser adoption by 40% on a $1M+ daily revenue stream via controllable image generation models.
@@ -125,9 +125,9 @@ leadership:
 skills:
   - group: Computing
     items:
-      - "High: Python, PyTorch"
-      - "Medium: Docker, k8s / Kubeflow"
-      - "Basic: JavaScript, C++"
+      - "High: Python, PyTorch, Docker, k8s / Kubeflow"
+      - "Medium: CI/CD (GitHub Actions, Terraform), C++"
+      - "Basic: JavaScript, Unix"
   - group: Languages
     items:
       - "Native/Fluent: English, Cantonese, Mandarin"

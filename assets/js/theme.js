@@ -2,50 +2,50 @@
 
 let toggleTheme = (theme) => {
   if (theme == "dark") {
-    setTheme("light");
+    setTheme("light", true);
   } else {
-    setTheme("dark");
-  }
-}
-
-
-let setTheme = (theme) =>  {
-  transTheme();
-  if (theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-  }
-  else {
-    document.documentElement.removeAttribute("data-theme");
-  }
-  localStorage.setItem("theme", theme);
-  
-  // Updates the background of medium-zoom overlay.
-  if (typeof medium_zoom !== 'undefined') {
-    medium_zoom.update({
-      background: getComputedStyle(document.documentElement)
-          .getPropertyValue('--global-bg-color') + 'ee',  // + 'ee' for trasparency.
-    })
+    setTheme("dark", true);
   }
 };
 
+let setTheme = (theme, animate = false) => {
+  if (animate) {
+    transTheme();
+  }
+  if (theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("theme", theme);
+  } else {
+    document.documentElement.removeAttribute("data-theme");
+    localStorage.removeItem("theme");
+  }
+
+  // Updates the background of medium-zoom overlay if enabled.
+  if (typeof medium_zoom !== "undefined") {
+    medium_zoom.update({
+      background:
+        getComputedStyle(document.documentElement).getPropertyValue("--global-bg-color") + "ee",
+    });
+  }
+};
 
 let transTheme = () => {
   document.documentElement.classList.add("transition");
   window.setTimeout(() => {
     document.documentElement.classList.remove("transition");
-  }, 500)
-}
-
+  }, 500);
+};
 
 let initTheme = (theme) => {
-  if (theme == null) {
+  if (theme == null || theme === "null") {
     const userPref = window.matchMedia;
-    if (userPref && userPref('(prefers-color-scheme: dark)').matches) {
-        theme = 'dark';
+    if (userPref && userPref("(prefers-color-scheme: dark)").matches) {
+      theme = "dark";
+    } else {
+      theme = "light";
     }
   }
-  setTheme(theme);
-}
-
+  setTheme(theme, false);
+};
 
 initTheme(localStorage.getItem("theme"));

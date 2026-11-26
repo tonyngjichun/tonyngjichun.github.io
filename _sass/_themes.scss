@@ -1,49 +1,49 @@
 /*******************************************************************************
  * Themes
  ******************************************************************************/
- 
+
 :root {
   --global-bg-color: #f7f2e9;
+  --global-card-bg: #ffffff;
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #0b1b2b;
-  --global-text-color-light: #586171;
-  --global-theme-color: #f08a24;
-  --global-hover-color: #d56c10;
-  --global-footer-bg-color: #0b1b2b;
-  --global-footer-text-color: #f7f2e9;
-  --global-footer-link-color: #f7f2e9;
-  --global-distill-app-color: #586171;
-  --global-divider-color: rgba(11, 27, 43, 0.15);
+  --global-text-color-light: #4b5565;
+  --global-theme-color: #c25e0a;
+  --global-accent-fill: #f08a24;
+  --global-accent-ink: #0b1b2b;
+  --global-hover-color: #9e4b06;
+  --global-footer-bg-color: transparent;
+  --global-footer-text-color: #4b5565;
+  --global-footer-link-color: #0b1b2b;
+  --global-divider-color: rgba(11, 27, 43, 0.14);
 
   .fa-sun {
-    display : none;
+    display: none;
   }
   .fa-moon {
-    padding-left: 10px;
-    padding-top: 12px;
-    display : block;
+    display: inline-block;
   }
 }
 
 html[data-theme='dark'] {
   --global-bg-color: #09111a;
+  --global-card-bg: #101a24;
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #f4efe7;
-  --global-text-color-light: #c2b9ad;
+  --global-text-color-light: #b6ada1;
   --global-theme-color: #f6a149;
+  --global-accent-fill: #f6a149;
+  --global-accent-ink: #09111a;
   --global-hover-color: #ffd09c;
-  --global-footer-bg-color: #f4efe7;
-  --global-footer-text-color: #09111a;
-  --global-footer-link-color: #09111a;
-  --global-distill-app-color: #c2b9ad;
-  --global-divider-color: #2a3947;
+  --global-footer-bg-color: transparent;
+  --global-footer-text-color: #b6ada1;
+  --global-footer-link-color: #f4efe7;
+  --global-divider-color: rgba(244, 239, 231, 0.15);
 
   .fa-sun {
-    padding-left: 10px;
-    padding-top: 12px;
-    display : block;
+    display: inline-block;
   }
   .fa-moon {
-    display : none;
+    display: none;
   }
 }
